@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <!-- the id can be anything unlike autowiring by name -->
+    <!-- checks the class for creating the bean and only one matching bean should be present -->
+    <bean id="specification1234" class="car.example.autowiring.constructor.Specification">
+        <property name="make" value="Toyota" />
+        <property name="model" value="Corolla" />
+    </bean>
+
+    <!-- injection happens with the help of constructor -->
+    <bean id="myCar" class="car.example.autowiring.constructor.Car"
+        autowire="constructor"
+    />
+</beans>
