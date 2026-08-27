@@ -1,0 +1,7 @@
+Spring Boot (Spring Framework + Prebuild Configuration + Embedded Servers)
+	- Spring vs Spring Boot (Why Spring Boot is preferred over Spring)
+	- components of spring boot (starters, auto configuration, spring boot actuator, embedded server, spring boot dev tools)
+	- advantages of spring boot
+	- architecture of spring boot (tiers/layers: presentation, service, data access) (ex: browser <-> controller <-> service <-> repository <-> database)
+	- how an API works in spring boot
+	
