@@ -1,9 +1,6 @@
 package org.example.springboot;
 
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 @RestController
 public class Controller {
@@ -14,8 +11,14 @@ public class Controller {
         return new JSONResponse("Hello World!");
     }
 
+    @GetMapping("/hello/{name}")
+    public JSONResponse helloParam(@PathVariable String name){
+        return new JSONResponse("Hello " + name + "!");
+    }
+
     @PostMapping("/hello")
     public JSONResponse helloPost(@RequestBody String name){
         return new JSONResponse("Hello " + name + "!");
     }
+
 }
