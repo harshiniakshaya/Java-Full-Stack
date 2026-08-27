@@ -1,12 +1,17 @@
 package employee.example.componentscan;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
 @Component("employee123")
 public class Employee {
+    @Value("123456")
     private int employeeID;
+    @Value("Hello")
     private String firstName;
+    @Value("${java.home}")
     private String lastName;
+    @Value("#{5000*4}") //to compute
     private double salary;
 
     public int getEmployeeID() {
