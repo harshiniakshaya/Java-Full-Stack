@@ -4,4 +4,5 @@ Spring Boot (Spring Framework + Prebuild Configuration + Embedded Servers)
 	- advantages of spring boot
 	- architecture of spring boot (tiers/layers: presentation, service, data access) (ex: browser <-> controller <-> service <-> repository <-> database)
 	- how an API works in spring boot
+	- understanding more about spring boot auto-configuration (spring MVC, dispatcherServlet, @RestController, @GetMapping, default error mapping)
 	

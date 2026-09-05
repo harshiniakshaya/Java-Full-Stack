@@ -1,0 +1,41 @@
+Controller
+Model
+Service
+@RestController, @GetMapping, @PostMapping, @DeleteMapping, @PutMapping
+@RequestBody, @PathVariable
+@Service for service implementation classes (implements service interface)
+@Autowired instead of constructor injection (using @Service)
+@Qualifier - for service impl(@Service) classes implementing the same service interface
+ResponseEntity
+@RequestMapping - at class level, using it instead of @Get/Post/Delete/Put Mapping
+
+ORM
+Controller, Service, Repository layers
+JPA - Java Persistence API/Jarkata Persistence API
+H2 database - Embedded and Server modes, in-memory (mem:)
+Entity
+Hibernate
+@Entity, @Id, @GeneratedValue (Generation Types: Auto, Identity, Sequence, Table)
+
+Lombok
+Lombok Annotations: @Getter, @Setter, (Constructor Annotations) @NoArgs, @RequiredArgs, @AllArgs Constructor, @Data, @Value, @Builder, @Cleanup
+
+Validations
+@NotNull, @NotEmpty, @Size(min=x, max=y), @Email, @Min(value), @Max(Value)
+Hibernate Validator
+@Valid
+
+Exception Handling (in global exception handler class)
+@RestControllerAdvice
+@ExceptionHandler, ResponseEntity
+ResponseStatusException
+Need of Custom Exceptions and Custom Exceptions implementation (ex: ResourceNotFoundException)
+
+Use of Jackson library - Json
+DTO - Data Transfer Objects (Custom response for APIs - allows to tailor the response) [Presentation Layer] (Why DTO is needed?)
+DTO Pattern 
+ModelMapper
+DTO and Response classes
+
+Pagination and Sorting:
+Pageable and Sort interface by Spring Data JPA
