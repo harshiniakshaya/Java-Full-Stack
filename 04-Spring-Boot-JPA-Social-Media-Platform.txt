@@ -1,0 +1,7 @@
+Multiple Entities and Relationships with JPA
+
+One-to-One relationship:
+User -> Profile and Profile -> User
+@OneToOne
+@JoinColumn
+Bidirectional Mapping: @JoinColumn and mappedBy to own and manage the relationship

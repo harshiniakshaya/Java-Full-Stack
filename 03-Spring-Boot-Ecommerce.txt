@@ -39,3 +39,31 @@ DTO and Response classes
 
 Pagination and Sorting:
 Pageable and Sort interface by Spring Data JPA
+
+Multiple Entities and Relationships with JPA (Social Media Platform)
+One-to-One, One-to-Many, Many-to-One, Many-to-Many
+@OneToOne
+@OneToMany, @ManyToOne
+@ManyToMany
+@JoinColumn(name = ""), @XtoX(mappedBy="")
+@JoinTable(name = "", joinColumns="", inverseJoinColumns="")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
