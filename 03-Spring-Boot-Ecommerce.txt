@@ -47,7 +47,13 @@ One-to-One, One-to-Many, Many-to-One, Many-to-Many
 @ManyToMany
 @JoinColumn(name = ""), @XtoX(mappedBy="")
 @JoinTable(name = "", joinColumns="", inverseJoinColumns="")
-
+Circular Reference in bidirectional relationship - @JsonIgnore
+Cascading, Types: Persist, Merge, Remove, , Refresh, Detach, All
+CascadeType.ALL
+CascadeType.PERSIST
+CascaseType.MERGE
+CascadeType.REMOVE
+FetchTypes: FetchType.LAZY (OneToMany, ManyToMany), FetchType.EAGER(OneToOne, ManyToOne)
 
 
 
